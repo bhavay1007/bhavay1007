@@ -1,16 +1,54 @@
-## Hi there 👋
+# Hi, I'm Bhavay Gupta 👋
 
-<!--
-**bhavay1007/bhavay1007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 About Me
+- 🎓 B.Tech IT @ IIIT Allahabad
+- 💻 Full Stack Developer
+- ⚡ Competitive Programmer (Codeforces Expert)
+- 📚 700+ DSA Problems Solved
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Tech Stack
+
+### Languages
+C++ • Java • Python • JavaScript • TypeScript
+
+### Frontend
+Next.js • React • HTML • CSS • Tailwind CSS
+
+### Backend
+Node.js • Express • NextAuth
+
+### Database
+MongoDB • MySQL
+
+### Tools
+Git • GitHub • Razorpay • Twilio • Postman
+
+---
+
+## 🌟 Featured Projects
+
+### Splitzy
+Subscription sharing platform with authentication, payments, and admin dashboard.
+
+### Medic History
+Digital medical records management system.
+
+### Habit Tracker
+Gamified productivity tracker using Java Swing.
+
+---
+
+## 📈 Competitive Programming
+
+- Codeforces Expert
+- 700+ Problems Solved
+
+---
+
+## 📫 Connect
+
+LinkedIn: https://www.linkedin.com/in/bhavay-gupta-10901530b/
+Portfolio: 
+Email: bhavaygupta1007@gmail.com
