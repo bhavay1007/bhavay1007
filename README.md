@@ -50,5 +50,5 @@ Gamified productivity tracker using Java Swing.
 ## 📫 Connect
 
 LinkedIn: https://www.linkedin.com/in/bhavay-gupta-10901530b/
-Portfolio: 
+
 Email: bhavaygupta1007@gmail.com
